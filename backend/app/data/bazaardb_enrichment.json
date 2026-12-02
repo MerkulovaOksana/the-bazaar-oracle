@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "bazaardb.gg",
-    "fetched_at": "2026-11-30T18:38:28.124171+00:00",
-    "wiki_catalog_items": 1893,
+    "fetched_at": "2026-12-02T01:51:54.170596+00:00",
+    "wiki_catalog_items": 1894,
     "wiki_catalog_monsters": 149
   },
   "items": {
@@ -9394,6 +9394,11 @@
       "image_url": "https://i.bazaardb.gg/v1/z20.0/2f91a084a2223fa7098350303bd3a116508886c7@256.webp/square?v=8&sig=Bo4%2Buo3dyjcOog367rTiCARE4k8%3D",
       "bazaar_desc": "Monstrous Marble: See 13 enchantments, 5 hidden abilities. Offered by 1 merchant. Every 5.0 sec.: Slow an item 5 second(s) Deal 100 Damage for each second of Slow on enemy items Passive: This cannot be Slowed, Frozen or Destroyed Patch 20.0.",
       "card_path": "/card/wnz3x6kf2m4lbkz5wcvx5lpdm1/Monstrous-Marble"
+    },
+    "pip_s_reroll_token": {
+      "image_url": "https://i.bazaardb.gg/v1/z20.0/ee8d950870cc2eecc72fd0e91b59982af1397753@256.webp/tall?v=8&sig=vvyhpS%2FbbaROtGNtCrPdXnK3tvA%3D",
+      "bazaar_desc": "Pip's Reroll Token: See 12 enchantments, 1 hidden ability. Passive: When you sell this, reroll your hourly Encounters Patch 20.3.",
+      "card_path": "/card/166x6l078xjh35mvv14bvvnlp6q/Pip's-Reroll-Token"
     }
   },
   "monsters": {
